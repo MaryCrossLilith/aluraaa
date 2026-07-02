@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cantina Express - Diga Adeus às Filas!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>🍔 Cantina Express</h1>
+            <p>Seu lanche na mão, sem perder o recreio.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="problema">
+            <h2>O Problema da Fila</h2>
+            <p>Todos nós conhecemos a dor: o sinal do recreio bate, você corre para a cantina e... a fila já está dobrando a esquina. Quando você finalmente consegue comprar seu lanche, o sinal toca de novo. Você perdeu seu tempo livre!</p>
+        </section>
+
+        <section class="solucao">
+            <h2>A Nossa Solução</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>1. Peça pelo Celular 📱</h3>
+                    <p>Faça seu pedido durante a aula de forma silenciosa ou antes de sair de casa.</p>
+                </div>
+                <div class="card">
+                    <h3>2. Pague Online 💳</h3>
+                    <p>Evite a troca de moedas e o troco demorado. Pague tudo direto pelo app.</p>
+                </div>
+                <div class="card">
+                    <h3>3. Retire no Balcão 🏃‍♂️</h3>
+                    <p>Vá direto para a fila exclusiva de "Retirada" e pegue seu lanche na hora.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="pedido">
+            <h2>Faça um Pedido (Simulação)</h2>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="nome">Seu Nome:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Ex: João Silva" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="lanche">Escolha seu Lanche:</label>
+                    <select id="lanche" name="lanche">
+                        <option value="coxinha">Coxinha de Frango - R$ 5,00</option>
+                        <option value="enroladinho">Enroladinho de Salsicha - R$ 4,50</option>
+                        <option value="pao-de-queijo">Pão de Queijo - R$ 3,00</option>
+                        <option value="sanduiche">Sanduíche Natural - R$ 6,00</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="bebida">Escolha sua Bebida:</label>
+                    <select id="bebida" name="bebida">
+                        <option value="refri">Refrigerante Lata - R$ 4,00</option>
+                        <option value="suco">Suco de Laranja - R$ 3,50</option>
+                        <option value="agua">Água Mineral - R$ 2,00</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn">Confirmar Pedido</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cantina Express. Projeto Escolar para resolver o problema da fila.</p>
+    </footer>
+
+</body>
+</html>
